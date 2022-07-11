@@ -9,3 +9,5 @@
 
 ### login()
 This function will prompt you to enter your 2FA code in the terminal.
+
+### logout()
