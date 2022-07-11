@@ -28,6 +28,18 @@ This function will return your Arlo account friends.
 ### getTwoFactorMethods()
 This function will return your Arlo account two factor methods.
 
+### getDevices(deviceType, filterProvisioned)
+This function will return your Arlo account devices.
+ - `deviceType` - The type of device to return. Can be 'camera', 'doorbell', 'basestation'.
+ - `filterProvisioned` - Boolean. Whether or not to filter out provisioned devices.
+
+### getDevice(device)
+This function will return a device from your Arlo account.
+ - `device` - Device object. Any keys in this object will be used to filter out the list of devices
+
+### getDeviceLocations()
+This function will return your Arlo account device locations.
+
 ### changeEmail(email)
 This function will change your Arlo account email.
  - `email` - The new email address.
@@ -60,6 +72,6 @@ This function will add a new friend to your Arlo account.
  - `email` - The email address of the friend.
  - `firstName` - The first name of the friend.
  - `lastName` - The last name of the friend.
- - `devices` - An object of devices to share with the friend.
+ - `devices` - An object of devices to share with the friend. Device IDs can be fetched with [getDevices()](https://github.com/easton36/arlo.js/wiki/Client#getDevices).
    - [Device Id]: [Device Name]
  - `admin` - Boolean. Whether or not the friend should be an admin of the account.
