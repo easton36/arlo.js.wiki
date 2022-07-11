@@ -11,3 +11,55 @@
 This function will prompt you to enter your 2FA code in the terminal.
 
 ### logout()
+This function will log you out of your Arlo account.
+
+### getAccount()
+This function will return your Arlo account information.
+
+### getProfile()
+This function will return your Arlo profile information.
+
+### getSession()
+This function will return your Arlo session information.
+
+### getFriends()
+This function will return your Arlo account friends.
+
+### getTwoFactorMethods()
+This function will return your Arlo account two factor methods.
+
+### changeEmail(email)
+This function will change your Arlo account email.
+ - `email` - The new email address.
+
+### changePassword(password)
+This function will change your Arlo account password.
+ - `password` - The new password.
+
+### updateProfile(firstName, lastName)
+This function will update your Arlo account profile.
+ - `firstName` - The new first name.
+ - `lastName` - The new last name.
+
+### setPrimaryTwoFactorMethod(factorId)
+This function will set your Arlo account primary two factor method.
+ - `factorId` - The ID of the two factor method. Can be fetched with [getTwoFactorMethods()](https://github.com/easton36/arlo.js/wiki/Client#getTwoFactorMethods).
+
+### addTwoFactorMethod(factor, factorType)
+This function will add a new two factor method to your Arlo account.
+You will be prompted to enter the two factor code sent to your new method in the terminal.
+ - `factor` - The two factor code.
+ - `factorType` - The type of two factor method. Can be either `SMS` or `EMAIL`.
+
+### removeTwoFactorMethod(factorId)
+This function will remove a two factor method from your Arlo account.
+ - `factorId` - The ID of the two factor method. Can be fetched with [getTwoFactorMethods()](https://github.com/easton36/arlo.js/wiki/Client#getTwoFactorMethods).
+
+### addFriend(email, firstName, lastName, devices, admin)
+This function will add a new friend to your Arlo account.
+ - `email` - The email address of the friend.
+ - `firstName` - The first name of the friend.
+ - `lastName` - The last name of the friend.
+ - `devices` - An object of devices to share with the friend.
+   - [Device Id]: [Device Name]
+ - `admin` - Boolean. Whether or not the friend should be an admin of the account.
